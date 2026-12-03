@@ -2,6 +2,10 @@
 
 Download the current official app from [Releases](https://github.com/Hushcedar/Vcamsx/releases/latest), then check the [setup guide](docs/SETUP.md).
 
+## Telegram
+
+[Contact VCAMSX on Telegram](https://t.me/vcamsxofficial) for support and updates.
+
 ## Report a problem
 
 [Open a GitHub issue](https://github.com/Hushcedar/Vcamsx/issues/new/choose) with:

@@ -70,10 +70,8 @@ After activation, use **My Keys / Buy Keys** to view your key, activation status
 
 VCAMSX is intended for authorized testing, development and personal media use. Use only media, accounts and devices you are authorized to use. Follow applicable laws and the rules of third-party services. Do not use VCAMSX to impersonate others or bypass identity, authentication or liveness checks.
 
-## Support & Contact
+## Support
 
-Join the official [VCAMSX Telegram](https://t.me/vcamsxofficial) for support and updates.
-
-Need help? [Contact VCAMSX on Telegram](https://t.me/vcamsxofficial). For technical bug reports, [open a support issue](https://github.com/Hushcedar/Vcamsx/issues/new/choose).
+[Join VCAMSX on Telegram](https://t.me/vcamsxofficial)
 
 © 2026 VCAMSX. All rights reserved.

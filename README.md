@@ -6,6 +6,8 @@
 
 Requires Android 10 or newer.
 
+**[Download MOCHI helper 2.9.4](https://t.me/mochicloner/92)** — install this separate third-party APK when using the MochiCloner non-root engine. Host Clone and Legacy / LSPosed do not require it.
+
 ## Key Features
 
 * **App Cloning:** Search installed apps, prepare and install supported clones, launch them from VCAMSX and add shortcuts to your home screen.
@@ -72,8 +74,6 @@ VCAMSX is intended for authorized testing, development and personal media use. U
 
 Join the official [VCAMSX Telegram](https://t.me/vcamsxofficial) for support and updates.
 
-For setup help, download problems, bug reports or feature requests, **[open a support issue](https://github.com/Hushcedar/Vcamsx/issues/new/choose)**.
-
-Include your phone model, Android version, selected engine, target app version and steps to reproduce the issue. Keep license keys, payment details and private media out of public issues.
+Need help? [Contact VCAMSX on Telegram](https://t.me/vcamsxofficial). For technical bug reports, [open a support issue](https://github.com/Hushcedar/Vcamsx/issues/new/choose).
 
 © 2026 VCAMSX. All rights reserved.

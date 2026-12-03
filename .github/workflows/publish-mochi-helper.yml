@@ -1,0 +1,24 @@
+name: Publish MochiCloner helper
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/publish-mochi-helper.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download and verify user-selected helper
+        run: |
+          set -euo pipefail
+          pip install --disable-pip-version-check gdown==5.2.0
+          gdown 'https://drive.google.com/uc?id=1bBqQ_g0IasqQC2zuPg71FBt4bORgUAWp' -O MochiCloner2.9.4.apk
+          echo '8d4f416ddd7080e8a1d8a8039214bb53a7bebe1b892af3c913c6c96cb7a3390e  MochiCloner2.9.4.apk' | sha256sum --check
+          unzip -t MochiCloner2.9.4.apk >/dev/null
+      - name: Attach helper to existing VCAMSX release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh release upload v2.1.3 MochiCloner2.9.4.apk

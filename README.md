@@ -44,9 +44,9 @@ Engine-selection text is available in English, French and Spanish.
 
 ## Purchasing a License
 
-VCAMSX uses a **30-day license**.
+While Free Mode is active, version 2.1.14 can open online without a purchase. When Free Mode ends, users without an active license can purchase or recover a key on the same version.
 
-When you open VCAMSX for the first time, the **Activate VCAMSX** screen appears automatically. You can buy your first key directly from this screen.
+When a license is required and no active key is found, the **Activate VCAMSX** screen appears automatically. You can buy your first key directly from this screen.
 
 1. Choose your payment method:
    * **Fiat · Flutterwave: ₦21,000 NGN.**

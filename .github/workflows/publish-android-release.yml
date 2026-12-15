@@ -6,7 +6,6 @@ on:
     paths:
       - version.json
       - release-payload/**
-      - .github/workflows/publish-android-release.yml
   workflow_dispatch:
 
 permissions:
@@ -35,7 +34,11 @@ jobs:
           version = metadata['version']
           assert re.fullmatch(r'\d+\.\d+\.\d+', version), 'Unexpected version format'
           assert metadata['package'] == 'com.wangyiheng.vcamsx'
-          assert metadata['version_code'] == 12
+          code = metadata['version_code']
+          assert type(code) is int and 0 < code <= 2100000000
+          releases = 'https://github.com/Hushcedar/Vcamsx/releases'
+          assert metadata['release_url'] == f'{releases}/tag/v{version}'
+          assert metadata['apk_url'] == f'{releases}/download/v{version}/VCAMSX.apk'
           assert re.fullmatch(r'[a-f0-9]{64}', metadata['sha256'])
           assert re.fullmatch(r'[a-f0-9]{64}', metadata['signing_certificate_sha256'])
           payload = pathlib.Path('release-payload') / ('VCAMSX-' + version + '.zip')
@@ -63,7 +66,7 @@ jobs:
           manifest = subprocess.check_output([str(build_tools / 'aapt'), 'dump', 'badging', str(apk_path)], text=True)
           assert "name='com.wangyiheng.vcamsx'" in manifest
           assert "versionName='" + version + "'" in manifest
-          assert "versionCode='12'" in manifest
+          assert f"versionCode='{code}'" in manifest
           assert 'application-debuggable' not in manifest
           (output / 'SHA256SUMS.txt').write_text(metadata['sha256'] + '  VCAMSX.apk\n')
           (output / 'release.json').write_text(json.dumps(metadata, indent=2) + '\n')

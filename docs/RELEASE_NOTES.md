@@ -1,9 +1,10 @@
-## VCAMSX 2.1.14
+## VCAMSX 2.1.15
 
-- Free Mode provides temporary online access without a purchase while enabled.
-- Existing paid keys keep their expiry. When Free Mode ends, purchase or restore a key inside the same app.
-- Required updates are checked before checkout. Payment prices load before the total appears.
-- Includes cached Live 3D photo mode and floating controls.
+- Improved still capture while a selected video is playing, including paused frames in supported camera paths.
+- Updated image and video delivery, framing, rotation, and floating controls for supported target apps.
+- Live 3D photo output and remote controls received stability and delivery fixes.
+- Host Clone startup reports clearer errors when a clone cannot connect.
+- Free Mode and existing paid keys continue to use the same online access rules.
 
 ### Install or update
 

@@ -44,7 +44,7 @@ Engine-selection text is available in English, French and Spanish.
 
 ## Purchasing a License
 
-While Free Mode is active, version 2.1.14 can open online without a purchase. When Free Mode ends, users without an active license can purchase or recover a key on the same version.
+While Free Mode is active, the current app can open online without a purchase. When Free Mode ends, users without an active license can purchase or recover a key on the same version.
 
 When a license is required and no active key is found, the **Activate VCAMSX** screen appears automatically. You can buy your first key directly from this screen.
 

@@ -1,70 +1,46 @@
-# Install and use VCAMSX
+# Set up VCAMSX
 
-## Requirements
+## 1. Install the app
 
-- Android **10 or newer**.
-- An ARM Android device; the APK contains `arm64-v8a` and `armeabi-v7a` native libraries.
-- Internet access for purchases and license checks.
-- A supported engine setup and target app. Root-based setups require their respective root/module tools.
+1. [Download the latest VCAMSX APK](https://github.com/Hushcedar/Vcamsx/releases/latest/download/VCAMSX.apk) on your Android phone. Android 10 or newer is required.
+2. Open the downloaded file and allow installation from your browser or file manager if Android asks.
+3. If VCAMSX is already installed, choose **Update**. Keep the existing app installed so its saved data stays on your phone.
+4. Open VCAMSX and allow the permissions needed for the features you use.
 
-## Install or update
+Download the file named **VCAMSX.apk**. The “Source code” ZIP files on GitHub are not Android installers.
 
-1. Download [VCAMSX.apk from the latest official release](https://github.com/Hushcedar/Vcamsx/releases/latest/download/VCAMSX.apk).
-2. Open the downloaded APK on your phone and allow installation from that browser or file manager if prompted.
-3. Choose **Update** if VCAMSX is already installed. Do not uninstall first; uninstalling may remove app data.
-4. Open VCAMSX and follow the engine-specific setup instructions.
+## 2. Choose how to use it
 
-If you see a ZIP archive instead of an Android installer, download **VCAMSX.apk** from the release's Assets list. Do not use GitHub's “Source code” archives.
+Select an engine in VCAMSX, then follow the tutorial shown in the app.
 
-## Choose an engine
+- **Host Clone:** Choose the app you want to use, prepare its clone, then tap **Install** and approve the Android prompt. Keep the original app installed.
+- **MochiCloner:** Install the [MochiCloner helper](https://t.me/mochicloner/92), create your clone and enable VCAMSX for that clone as shown in the tutorial.
+- **Legacy / LSPosed:** On a compatible rooted phone, enable VCAMSX in LSPosed, select your target apps and restart them.
 
-### Legacy · LSPosed
+Some apps may limit camera features or prevent use in a clone. If a setup does not work with your chosen app, try another supported setup.
 
-Use this route on a compatible rooted phone with LSPosed. Enable VCAMSX as a module, choose your target apps in the module scope and follow the in-app tutorial. Restart the target app after changing its module scope.
+## 3. Add your media
 
-### Clone · No Root
+1. Select the app you want to use in VCAMSX.
+2. Choose a photo or video, or enter a supported stream link.
+3. Turn on the matching photo or video option.
+4. Open your selected app and start its camera.
+5. Use the floating controls to pause, restart, rotate, mirror, zoom or move the picture.
 
-Choose the no-root setup offered inside VCAMSX:
+For supported voice messages, select a separate audio file. For supported calls, you can use the audio from your video. Audio controls appear in VCAMSX when available for your setup.
 
-- **MochiCloner:** follow the in-app tutorial and enable VCAMSX for the selected clone in the helper's module settings.
-- **VCAMSX Host Clone:** select an installed app, prepare its separate APK, then use **Install** and approve Android's installation prompt. Keep the original app installed.
+## 4. Activate or restore a key
 
-These are different setup routes. Use the instructions for the route you selected. Compatibility varies, especially for apps that require Google services or enforce restrictions on cloned environments.
+If the activation screen appears, buy a key there or tap **Already have a key?** and enter your saved key. If you have just paid, return to VCAMSX and tap **I paid · Check**. You can find and copy your key later in **My Keys**.
 
-### Standalone
+Keep a private copy of your key and payment receipt. If payment confirmation is still pending, check again before making another purchase.
 
-Follow the availability state displayed in your app. An unavailable or coming-soon engine cannot be enabled through this repository.
+## Need help?
 
-## Select media
+- **APK will not install:** Make sure you downloaded **VCAMSX.apk**, not a ZIP file. If an update fails, keep the Android error message and contact support before removing the installed app.
+- **Your selected app shows the phone camera:** Check that you selected the right app and media in VCAMSX, completed its engine tutorial and turned on the matching photo or video option. Close and reopen the selected app.
+- **Clone will not open:** Check the tutorial for your chosen engine and try preparing the clone again. Some apps do not support cloned installations.
+- **Audio is missing:** Check that you selected the intended audio source and that the other app is recording or in a call.
+- **Purchase is pending:** Tap **I paid · Check** and keep your receipt.
 
-1. Select the target app.
-2. Add a video or image, or enter a supported streaming URL.
-3. Enable the matching injection setting.
-4. Open the target app and start its camera session.
-5. Use **Floating controls** to control playback while the target app is active.
-
-### Audio
-
-- **Add Audio** selects a separate file for voice-note injection.
-- **Inject video audio** uses the selected video's soundtrack during supported calls.
-- **Local audio monitor** lets you hear the injected audio while the microphone is active; it stops when capture ends.
-- The decoding toggle changes between software and hardware decoding. Test each mode on your device if playback is not smooth.
-
-## Activate or restore access
-
-Open **My Keys / Buy Keys**. Buy through the in-app gateway or restore access using your clean 36-character UUID license key. Keep a private copy of the key.
-
-If you already paid, reopen VCAMSX and tap **I paid · Check**. Keep your receipt; do not pay repeatedly while confirmation is pending.
-
-## Troubleshooting
-
-| Problem | What to check |
-| --- | --- |
-| Download will not install | Confirm that you downloaded the actual `VCAMSX.apk` release asset. |
-| Update is rejected | Confirm that your existing app is an official VCAMSX build. Keep the Android error message and report it before uninstalling. |
-| Target app does not receive media | Check engine setup, selected target, media selection, injection switches and module scope. Restart the target app. |
-| Clone crashes or cannot sign in | Record the target app version, engine, Android version and crash details. Google-dependent apps are not guaranteed to work in Host Clone. |
-| No audio reaches the other side | Check which audio source is enabled and whether the target app is actively capturing audio. |
-| Payment still pending | Tap **I paid · Check** and keep your receipt. |
-
-For further help, [open a support issue](https://github.com/Hushcedar/Vcamsx/issues/new/choose). Public reports must not include keys, receipts or private media.
+For more help, [contact VCAMSX on Telegram](https://t.me/vcamsxofficial). Keep keys, receipts and private media out of public messages.

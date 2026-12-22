@@ -1,5 +1,6 @@
 ## VCAMSX 2.1.15
 
+- Added a Liveness ON/OFF control in the floating panel for subtle motion when using a still image.
 - Improved still capture while a selected video is playing, including paused frames in supported camera paths.
 - Updated image and video delivery, framing, rotation, and floating controls for supported target apps.
 - Live 3D photo output and remote controls received stability and delivery fixes.

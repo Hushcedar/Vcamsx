@@ -2,6 +2,7 @@
 
 ## 2.1.15
 
+- Added a Liveness ON/OFF floating control for still-image motion.
 - Improved video-frame still capture and paused-frame handling in supported camera apps.
 - Refined Live 3D photo delivery, remote controls, image framing and orientation.
 - Improved Host Clone startup diagnostics.

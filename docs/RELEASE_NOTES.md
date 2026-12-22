@@ -5,7 +5,6 @@
 - Updated image and video delivery, framing, rotation, and floating controls for supported target apps.
 - Live 3D photo output and remote controls received stability and delivery fixes.
 - Host Clone startup reports clearer errors when a clone cannot connect.
-- Free Mode and existing paid keys continue to use the same online access rules.
 
 ### Install or update
 

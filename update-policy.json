@@ -1,8 +1,8 @@
 {
-  "latest_version": "2.1.15",
-  "latest_version_code": 27,
-  "min_version": "2.1.15",
-  "min_version_code": 27,
+  "latest_version": "2.1.16",
+  "latest_version_code": 25,
+  "min_version": "2.1.16",
+  "min_version_code": 25,
   "message": "",
   "download_url": "https://github.com/Hushcedar/Vcamsx/releases/latest"
 }

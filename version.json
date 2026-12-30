@@ -1,14 +1,14 @@
 {
   "app": "VCAMSX",
-  "version": "2.1.15",
-  "version_code": 27,
+  "version": "2.1.16",
+  "version_code": 28,
   "package": "com.wangyiheng.vcamsx",
   "min_android": "10",
   "min_sdk": 29,
-  "published": "2026-12-22",
-  "apk_url": "https://github.com/Hushcedar/Vcamsx/releases/download/v2.1.15/VCAMSX.apk",
-  "release_url": "https://github.com/Hushcedar/Vcamsx/releases/tag/v2.1.15",
-  "size_bytes": 119820411,
-  "sha256": "816b5abe4f8ec46af03831e8b194e5e8d21bffa5cb711f5a6f59e997231678a5",
+  "published": "2026-12-30",
+  "apk_url": "https://github.com/Hushcedar/Vcamsx/releases/download/v2.1.16/VCAMSX-2.1.16.apk",
+  "release_url": "https://github.com/Hushcedar/Vcamsx/releases/tag/v2.1.16",
+  "size_bytes": 119832699,
+  "sha256": "6c266fba236ea702d8e3b5aed2d420ef0be077c50b04b16c22819658d59e6907",
   "signing_certificate_sha256": "a4d96b796ff34c34e20b0ab8a91014bbaba873852a7b0ebfa85206b2b2778f7d"
 }
